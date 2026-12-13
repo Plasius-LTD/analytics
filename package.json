@@ -56,7 +56,7 @@
     "react": "^19"
   },
   "dependencies": {
-    "@plasius/schema": "^1.5.7"
+    "@plasius/schema": "^1.5.8"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
