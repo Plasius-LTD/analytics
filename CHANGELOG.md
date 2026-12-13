@@ -4,6 +4,20 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [1.4.8] - 2026-12-13
+
 - Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-12-13). Refresh published Plasius package baselines after upstream releases.
 
 - **Added**
@@ -521,3 +535,4 @@ All notable changes to this project are documented in this file.
 [1.4.5]: https://github.com/Plasius-LTD/analytics/releases/tag/v1.4.5
 [1.4.6]: https://github.com/Plasius-LTD/analytics/releases/tag/v1.4.6
 [1.4.7]: https://github.com/Plasius-LTD/analytics/releases/tag/v1.4.7
+[1.4.8]: https://github.com/Plasius-LTD/analytics/releases/tag/v1.4.8
